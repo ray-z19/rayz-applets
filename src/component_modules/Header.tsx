@@ -4,7 +4,6 @@ import pageStyles from "../css_modules/PageStyles.module.css"
 import imageStyles from "../css_modules/ImageStyles.module.css"
 
 import landingPage from "../assets/home.png"
-import scientificCalculator from "../assets/scientific-calculator.png"
 
 const Header = () => {
   const navigate = useNavigate();
@@ -13,14 +12,14 @@ const Header = () => {
     navigate("/")
   }
   
-  const navigateCalculator = () => {
-    navigate("/calculator")
-  }
-  
   return (
     <div className={pageStyles["header"]}>
-      <img src={landingPage} alt="Landing Page" className={imageStyles["header-icons"]} onClick={navigateLanding}/>
-      <img src={scientificCalculator} alt="Calculator Page" className={imageStyles["header-icons"]} onClick={navigateCalculator}/>
+      <img
+        src={landingPage}
+        alt="Landing Page"
+        className={imageStyles["header-icons"]}
+        onClick={navigateLanding}
+        />
     </div>
   )
 }
